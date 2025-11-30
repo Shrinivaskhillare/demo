@@ -1,3 +1,2 @@
 # demo
-iygyif
-uiygiygi
+my first git repo..
